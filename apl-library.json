@@ -1,20 +1,20 @@
 {
-  "name": "simple_dwd_weatherforecast",
-  "package": "simple_dwd_weatherforecast",
-  "version": "1.0.0",
-  "title": "مكتبة simple_dwd_weatherforecast — مكتبة simple_dwd_weatherforecast للغة APL للغة APL",
-  "description": "مكتبة simple_dwd_weatherforecast للغة APL. كلمات عربية للغة APL تلف حزمة simple_dwd_weatherforecast.",
-  "entry": "simple_dwd_weatherforecast_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "simple_dwd_weatherforecast"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "simple_dwd_weatherforecast"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-simple_dwd_weatherforecast"
+ "name": "simple_dwd_weatherforecast",
+ "package": "simple_dwd_weatherforecast",
+ "version": "1.0.0",
+ "title": "مكتبة simple_dwd_weatherforecast للغة APL",
+ "description": "مكتبة simple_dwd_weatherforecast للغة APL. كلمات عربية للغة APL تلف حزمة simple_dwd_weatherforecast.",
+ "entry": "simple_dwd_weatherforecast_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "simple_dwd_weatherforecast"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "simple_dwd_weatherforecast"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-simple_dwd_weatherforecast"
 }
