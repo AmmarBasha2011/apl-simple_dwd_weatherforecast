@@ -3,7 +3,7 @@
  "package": "simple_dwd_weatherforecast",
  "version": "1.0.0",
  "title": "مكتبة simple_dwd_weatherforecast للغة APL",
- "description": "مكتبة simple_dwd_weatherforecast للغة APL. كلمات عربية للغة APL تلف حزمة simple_dwd_weatherforecast.",
+ "description": "تنزيل توقّعات الطقس الألمانية بأسماء عربية: المحطات والخرائط.",
  "entry": "simple_dwd_weatherforecast_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
